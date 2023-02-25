@@ -1,8 +1,10 @@
-The IPEM, IoT Power Energy Monitor board, has been designed to be flexible and whilst providing Energy Monitoring functionality, it also has other options for experimenting.
+The **IPEM, IoT Power Energy Monitor** board, has been designed to be flexible and whilst providing Energy Monitoring functionality, it also has other options for experimenting.
 
-Connections have been designed to be straight forward.
+Connections have been designed to be straight forward, whilst allowing the board to neatly fit inside an enclosure - if required.
 
 ![IPEM ESP32 ATM90E32 ATM90E36 IoT Power Energy Monitor Board Connections](https://ditronix.net/wp-content/uploads/2023/02/IPEM-ESP32-ATM90E32-ATM90E36-IoT-Power-Energy-Monitor-Board-Connections-1-scaled.jpg)
+
+**Board Connection and Interfaces**
 
 <ul>
  	<li><strong>ATM90E3x <em>Options</em></strong>
