@@ -51,7 +51,9 @@ Whilst the PCB itself remains consistent between the two variants, we need to ma
 **ATM90E36**
 
 * R27 and R28 = 1K
+* R19 and R20 = 2R4
 * C9 = 18n
+
 ![ATM90E36](https://ditronix.net/wp-content/uploads/2023/02/IPEM-ESP32-ATM90E36-Configured-CT4-Input-SDK-1.2302-201P.png)
 
 
