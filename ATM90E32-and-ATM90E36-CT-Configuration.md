@@ -1,4 +1,4 @@
-The IPEM, IoT Power Energy Monitor board, has been designed to provide compatibility for either an ATM90E32 or ATM90E36 Energy Metering device, as highlighted below for the forth CT input.  CT1, CT2 and CT3 remain the same for both devices.
+The **IPEM, IoT Power Energy Monitor** board, has been designed to provide compatibility for either an ATM90E32 or ATM90E36 Energy Metering device, as highlighted below for the forth CT input.  CT1, CT2 and CT3 remain the same for both devices.
 
 <ul>
  	<li><strong>ATM90E3x <em>Options</em></strong>
@@ -35,6 +35,10 @@ The IPEM, IoT Power Energy Monitor board, has been designed to provide compatibi
 </ul>
 </li>
 </ul>
+
+
+***
+
 
 Whilst the PCB itself remains consistent between the two variants, we need to make alterations to the solder jumpers and ideally a minor tweak to the RC network.
 
