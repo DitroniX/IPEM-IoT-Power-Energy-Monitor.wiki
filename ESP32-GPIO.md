@@ -20,8 +20,6 @@ The two main ESP32 variants used on the IPEM boards are:
 
 The below table displays which ESP32 GPIO is used and the associated net.
 
-<body link="#0563C1" vlink="#954F72">
-
 Pin | GP | Function | Boot     State | IPEM     Net
 -- | -- | -- | -- | --
 33 | 21 | SDA |   | SDA
