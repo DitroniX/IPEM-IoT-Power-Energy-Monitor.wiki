@@ -1,4 +1,4 @@
-![](https://ditronix.net/wp-content/uploads/2023/02/IPEM-ESP32-ATM90E3x-SDK-1.2302-101-PCB-SMD-BETA-scaled.jpg)
+![IPEM ESP32-ATM90E3x-SDK-1.2302-101-PCB-SMD-BETA-1](https://ditronix.net/wp-content/uploads/2023/02/IPEM-ESP32-ATM90E3x-SDK-1.2302-101-PCB-SMD-BETA-1-scaled.jpg)
 
 <p dir="auto">The <strong>IPEM IoT Power Energy Monitor</strong> board main features:</p>
 
