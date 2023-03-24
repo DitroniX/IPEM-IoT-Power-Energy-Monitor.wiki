@@ -143,3 +143,6 @@ In order to facilitate chunks of duplicated code with different values, pending 
 	-	A number of variables, prefixed with 'idx', are used to enable, or disable, publishing of the related data.
 		-	Default of these index variables is 0.
 		-	Device needs to be created in Domoticz.
+
+
+Further information on Domoticz setup can be found in [Wiki](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/wiki/IPEM-Integration-with-Domoticz)
