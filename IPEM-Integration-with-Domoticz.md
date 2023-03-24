@@ -1,4 +1,4 @@
-**IPEM **‘IPEM_1_Test_Code_ATM90E32_ATM90E36’ contains a number of software options, some of which will configure the code to publish directly to Domoticz.
+IPEM ‘IPEM_1_Test_Code_ATM90E32_ATM90E36’ contains a number of options, some of which will configure the code to publish directly to Domoticz.
 
 Assuming you have already calibrated the IPEM board, or taken the defaults for voltage and current settings, this wiki page allow you to easily setup for publishing to Domoticz, based on the ATM90E32.
 
@@ -30,34 +30,34 @@ Once the WiFI is configured
 ------------
 **Example Settings**
 
-int idxLineVoltage1 = 82;      // LineVoltage1 - Urms - Line 1 Voltage RMS
-int idxLineVoltage2 = 0;       // LineVoltage2 - Urms - Line 2 Voltage RMS
-int idxLineVoltage3 = 0;       // LineVoltage3 - Urms - Line 3 Voltage RMS
-int idxLineVoltageAverage = 0; // LineVoltageAverage - Urms - Line Average Voltage RMS (V1+V2+V3/3)
-int idxLineVoltageTotal = 0;   // LineVoltageTotal - Urms - Line Voltage Total RMS (V1+0+V3)
+		int idxLineVoltage1 = 82;      // LineVoltage1 - Urms - Line 1 Voltage RMS
+		int idxLineVoltage2 = 0;       // LineVoltage2 - Urms - Line 2 Voltage RMS
+		int idxLineVoltage3 = 0;       // LineVoltage3 - Urms - Line 3 Voltage RMS
+		int idxLineVoltageAverage = 0; // LineVoltageAverage - Urms - Line Average Voltage RMS (V1+V2+V3/3)
+		int idxLineVoltageTotal = 0;   // LineVoltageTotal - Urms - Line Voltage Total RMS (V1+0+V3)
 
-int idxLineCurrentCT1 = 83;  // LineCurrentCT1 - Irms - Line 1 Current RMS
-int idxLineCurrentCT2 = 84;  // LineCurrentCT2 - Irms - Line 2 Current RMS
-int idxLineCurrentCT3 = 85;  // LineCurrentCT3 - Irms - Line 3 Current RMS
-int idxLineCurrentCT4 = 0;   // LineCurrentCT4 - Irms - Line 4 Current RMS (ESP)
-int idxLineCurrentCTN = 0;   // LineCurrentCTN - Irms - Line N Current RMS
-int idxLineCurrentTotal = 0; // LineCurrentTotal - Irms - Line Total Current RMS (CT1+CT2+CT3+(CT4))
+		int idxLineCurrentCT1 = 83;  // LineCurrentCT1 - Irms - Line 1 Current RMS
+		int idxLineCurrentCT2 = 84;  // LineCurrentCT2 - Irms - Line 2 Current RMS
+		int idxLineCurrentCT3 = 85;  // LineCurrentCT3 - Irms - Line 3 Current RMS
+		int idxLineCurrentCT4 = 0;   // LineCurrentCT4 - Irms - Line 4 Current RMS (ESP)
+		int idxLineCurrentCTN = 0;   // LineCurrentCTN - Irms - Line N Current RMS
+		int idxLineCurrentTotal = 0; // LineCurrentTotal - Irms - Line Total Current RMS (CT1+CT2+CT3+(CT4))
 
-int idxCalculatedPowerCT1 = 86;  // Calculated Power V*A Watts RMS
-int idxCalculatedPowerCT2 = 87;  // Calculated Power V*A Watts RMS
-int idxCalculatedPowerCT3 = 88;  // Calculated Power V*A Watts RMS
-int idxCalculatedPowerCT4 = 0;   // Calculated Power V*A Watts RMS (ESP)
-int idxCalculatedTotalPower = 0; // CalculatedTotalPower
+		int idxCalculatedPowerCT1 = 86;  // Calculated Power V*A Watts RMS
+		int idxCalculatedPowerCT2 = 87;  // Calculated Power V*A Watts RMS
+		int idxCalculatedPowerCT3 = 88;  // Calculated Power V*A Watts RMS
+		int idxCalculatedPowerCT4 = 0;   // Calculated Power V*A Watts RMS (ESP)
+		int idxCalculatedTotalPower = 0; // CalculatedTotalPower
 
-int idxActivePowerCT1 = 89;  // ActivePowerCT1 - Pmean - Line Mean Active Power
-int idxActivePowerCT2 = 90;  // ActivePowerCT2 - Pmean - Line Mean Active Power
-int idxActivePowerCT3 = 91;  // ActivePowerCT3 - Pmean - Line Mean Active Power
-int idxTotalActivePower = 0; // TotalActivePower - Pmean - Line Mean Active Power
+		int idxActivePowerCT1 = 89;  // ActivePowerCT1 - Pmean - Line Mean Active Power
+		int idxActivePowerCT2 = 90;  // ActivePowerCT2 - Pmean - Line Mean Active Power
+		int idxActivePowerCT3 = 91;  // ActivePowerCT3 - Pmean - Line Mean Active Power
+		int idxTotalActivePower = 0; // TotalActivePower - Pmean - Line Mean Active Power
 
-int idxActivePowerImportCT1 = 92;  // ActivePowerCT1 - Pmean - Line Mean Active Power Import
-int idxActivePowerImportCT2 = 93;  // ActivePowerCT2 - Pmean - Line Mean Active Power Import
-int idxActivePowerImportCT3 = 94;  // ActivePowerCT3 - Pmean - Line Mean Active Power Import
-int idxTotalActivePowerImport = 0; // TotalActivePower - Pmean - Line Mean Active Power Import
+		int idxActivePowerImportCT1 = 92;  // ActivePowerCT1 - Pmean - Line Mean Active Power Import
+		int idxActivePowerImportCT2 = 93;  // ActivePowerCT2 - Pmean - Line Mean Active Power Import
+		int idxActivePowerImportCT3 = 94;  // ActivePowerCT3 - Pmean - Line Mean Active Power Import
+		int idxTotalActivePowerImport = 0; // TotalActivePower - Pmean - Line Mean Active Power Import
 
 ------------
 
