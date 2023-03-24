@@ -33,29 +33,29 @@ In order to facilitate chunks of duplicated code with different values, pending 
 
 **file : \src\main.cpp**
 
- - Variable - LoopDelay 
+ - Variable - **LoopDelay**
 	 - Default 1
 	 - Used in the 'Loop' 1 = 1 second.
- - Variable - EnableBasicLoop
+ - Variable - **EnableBasicLoop**
 	 - Default false
 	 - Default is to only display registers once upon boot or pressing of the user button.  
 	 - Set to true to display loop readings.
- - Variable - EnableDisplayBoardConfiguration
+ - Variable - **EnableDisplayBoardConfiguration**
 	 - Default false
 	 - Set to true to display board software configuration Information
 ------------
 **file : \include\IPEM_Hardware.h**
 		
 **Basic Settings**
- - Variable -  EnableAveraging 
- - Default true
- - Set to true to enable averaging (ESP32 DCV).
- - Variable -  DisableHardwareTest
- - Default false
- - Set to true to speed up booting. 
- - Variable -  EnableNoiseFilterSquelch
- - Default true
- - This realtes to NoiseFilterSquelch Threshold.  false returns raw values.
+ - Variable -  **EnableAveraging**
+	 - Default true
+	 - Set to true to enable averaging (ESP32 DCV).
+ - Variable -  **DisableHardwareTest**
+	 - Default false
+	 - Set to true to speed up booting. 
+ - Variable -  **EnableNoiseFilterSquelch**
+	 - Default true
+	 - This realtes to NoiseFilterSquelch Threshold.  false returns raw values.
 
 **ATMDEVICE Calibration Defaults**
  - Variable - **LineFreq**
@@ -135,11 +135,11 @@ In order to facilitate chunks of duplicated code with different values, pending 
 	-	Domoticz Server IP Address (Typically a Fixed Local Address)
 -	Variable **port**
 	-	Domoticz Network Port (Default)
--	Variable EnableDomoticz
+-	Variable **EnableDomoticz**
 	-	Default false
 	-	Change to true to enable read Loop and sending data to Domoticz.
 	-	Important - You WILL need to setup hardware index in Domoticz
--	Domoticz Hardware Device Indexes
+-	**Domoticz Hardware Device Indexes**
 	-	A number of variables, prefixed with 'idx', are used to enable, or disable, publishing of the related data.
 		-	Default of these index variables is 0.
 		-	Device needs to be created in Domoticz.
