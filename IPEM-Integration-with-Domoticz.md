@@ -29,7 +29,7 @@ Assuming you have already calibrated the IPEM board, or taken the defaults for v
 
 Once the WiFI is configured and the Index setup, IPEM will continually publish index values every 1 second.  This loop frequency can be easily changed in **\src\main.cpp   **
 
-Just change LoopDelay = 1, to whatever you need.  Loop Delay in Seconds, or part seconds i.e LoopDelay = 1.5 will be 1.5 seconds.
+Just change LoopDelay = 1, to whatever you need.  Loop Delay in Seconds, i.e LoopDelay = 5 will be 5 seconds.
 
 ------------
 **Example Settings**
