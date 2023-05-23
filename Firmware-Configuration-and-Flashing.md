@@ -75,7 +75,9 @@ From the 'box', the firmware have been thoroughly tested and should open, and co
 
 PlatformIO should automatically install any libraries not already installed and then connect to the IPEM board.  Once compiled (Click Upload in Status Bar), it should flash the board.
 
-Once flashed, Open the 'Serial Monitor' (Click Serial Monitor in Status Bar), and you should see the default output from the IPEM board.
+Once flashed, Open the 'Serial Monitor' (Click Serial Monitor in Status Bar), and you should see the default output from the IPEM board.  Press RESET to refresh the Serial Monitor Info.
+
+NB.  You can also press (for 1 second), the USER BUTTON to refresh the information displayed.
 
 **Firmware Configuration**
 
