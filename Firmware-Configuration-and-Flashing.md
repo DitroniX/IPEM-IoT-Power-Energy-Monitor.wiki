@@ -128,7 +128,8 @@ Now you have proven the flashing and test concept, we can now expand to the opti
 		- Set to true, once you have setup the Device Indexes.
 	* **Domoticz Hardware Device Indexes**
 		- Simply change index('s) from 0 to a 'device index number', which you want to publish.
-		- A Variable list can be found [here](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/wiki/IPEM-Variables-and-Functions)
+		- A Variable list can be found [here](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/wiki/IPEM-Variables-and-Functions
+		- A Domoticz list can also be found [here](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/wiki/Domoticz-Variables)
 						
 **Web Server and Push OTA**			
 
