@@ -6,11 +6,8 @@ Originally, the purpose of '[IPEM_1_Test_Code_ATM90E32_ATM90E36](https://github.
 
 As time moved on, the single code base, expanded to include various functions, which applies to all variations of IPEM.  This makes it easier to maintain and configure, irrespective of board version.
 
-IPEM 
 
-
-
-**Board Overview**
+**IPEM Board Overview**
 
 The main purpose of the code, is to provide an array of functionality, such as:
 
@@ -131,6 +128,7 @@ Now you have proven the flashing and test concept, we can now expand to the opti
 		- Set to true, once you have setup the Device Indexes.
 	* **Domoticz Hardware Device Indexes**
 		- Simply change index('s) from 0 to a 'device index number', which you want to publish.
+		- A Variable list can be found [here](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/wiki/IPEM-Variables-and-Functions)
 						
 **Web Server and Push OTA**			
 
