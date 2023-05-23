@@ -132,12 +132,11 @@ Now you have proven the flashing and test concept, we can now expand to the opti
 		- Set to true, once you have setup the Device Indexes.
 	* **Domoticz Hardware Device Indexes**
 		- Simply change index('s) from 0 to a 'device index number', which you want to publish.
-		- A Variable list can be found [here](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/wiki/IPEM-Variables-and-Functions
-		- A Domoticz list can also be found [here](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/wiki/Domoticz-Variables)
+		- A Variable list can be found [here](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/wiki/Domoticz-Variables)
 						
 **Web Server and Push OTA**			
 
-The Web Server will assume the IP, either via DHSP or Static, which ever you setup.
+The Web Server will assume the IP, either via DHCP or Static, which ever you setup.
 
 To find the IP address, it will be displayed on both the Serial Monitor and OLED Display, upon pressing board Reset.			
 
