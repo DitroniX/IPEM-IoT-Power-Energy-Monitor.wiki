@@ -6,6 +6,10 @@ Originally, the purpose of '[IPEM_1_Test_Code_ATM90E32_ATM90E36](https://github.
 
 As time moved on, the single code base, expanded to include various functions, which applies to all variations of IPEM.  This makes it easier to maintain and configure, irrespective of board version.
 
+You can use this firmware for both:
+* Testing (modify as needed to suit your integration requirements)
+* Final Application (just configure and flash)
+
 
 **IPEM Board Overview**
 
