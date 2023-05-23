@@ -1,6 +1,6 @@
 The IPEM Test and Development Firmware has evolved a great deal over a short period and this Wiki page will hopefully provide some insight to it's features and options.
 
-The below, is a list of the available information which is provided from the IPEM firmware.
+The below, is a list of the available information which is provided from the IPEM firmware.  These include:
 
 * **Line Voltages (Mains RMS AC Voltage)**
 	* LineVoltage1 
@@ -64,7 +64,21 @@ The below, is a list of the available information which is provided from the IPE
 	* PhaseAngleCT3
 * **Misc**
 	* ChipTemperature 
-	* LineFrequency
+	* LineFrequency (Mains Frequency Hz)
+	* NTC (PCB Temperature Sensor)
+	* DCV (DC Input Voltage)
+* **WiFi**
+	* SSID
+	* IP Address
+	* Subnet Mask
+	* Gateway
+	* DNS 1 and 2
+	* MAC Address / Chip ID
+	* Hostname
+	* RSSI (Signal Strength)
+	* BoardLocation
+
+
 
 
 
