@@ -92,6 +92,8 @@ Now you have proven the flashing and test concept, we can now expand to the opti
 * **ATM90E3x.cpp** {src folder} *Nothing to update.*
 
 * **IPEM_Hardware.h** {include folder}
+	* **App USER**
+		* Change 'LocationName', to something more descriptive, such as Home, Solar, Workshop etc.
 	* **Constants USER**
 		* These can be left as the defaults
 	* **OLED Instance**
