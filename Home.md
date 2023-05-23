@@ -2,7 +2,7 @@ Welcome to the **IPEM-IoT-Power-Energy-Monitor** wiki!
 
 These GitHub Wiki pages are work-in-progress, as this new board has just been released.
 
-* For Installation, Flashing and Configuration information click [here](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/wiki/Firmware-Configuration-and-Flashing)
+**For Installation, Flashing and Configuration information click [here](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/wiki/Firmware-Configuration-and-Flashing)**
 
 **IPEM with OLED**
 ![Display-Type-B](https://ditronix.net/wp-content/uploads/2023/05/IPEM-with-OLED-Display.jpg?raw=true)
