@@ -45,16 +45,15 @@ With the **IPEM** board in hand, you are not doubt eager to get it running, with
 
 
 -   **Initial Configuration**
-
--   Leave as defaults (for ATM90E32)
+-   	Leave as defaults (for ATM90E32)
 
 -   **Setup WiFi**
-- Goto 'WiFi-OTA.h'
-	- Enter SSID/PWD
-	- Static IP Required?
-		- Enter IP or leave for DHCP
+	- Goto 'WiFi-OTA.h'
+		- Enter SSID/PWD
+		- Static IP Required?
+			- Enter IP or leave for DHCP
 	- Check WebServer
-		- Open Webbrowser using board IP address
+		- Open Web Browser using board IP address
 
 ![IPEM PlatformIO - WiFi Settings](https://ditronix.net/wp-content/uploads/2023/05/IPEM-PlatformIO-WiFi-Settings.png)
 
