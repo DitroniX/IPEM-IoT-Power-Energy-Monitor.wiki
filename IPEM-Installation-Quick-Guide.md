@@ -27,14 +27,16 @@ With the **IPEM** board in hand, you are not doubt eager to get it running, with
 
 ![ArduinoIDE Serial Monitor](https://ditronix.net/wp-content/uploads/2023/05/IPEM-ArduinoISE-Serial-Monitor.png)
 
+*IPEM with OLED in the enclosure (available in our shop)
+*
 ![IPEM - Checking OLED Display (Cased)](https://ditronix.net/wp-content/uploads/2023/05/IPEM-Checking-OLED-Dispay-scaled.jpg)
 
 -   **First Flashing**
 	- Board already hardware configured for baseline use
-	- Board already software tested (using x)
+	- Board already software tested (using the below code)
 	- Download folder [source code](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/tree/main/Code/IPEM_1_Test_Code_ATM90E32_ATM90E36)
 	- Open folder using PlatformIO
-		- Libraries should auto update as needed
+		- Libraries should auto update as needed - saves hassle.
 	- Check code compiles without any errors
 	- Flash firmware via USB
 	- Check Serial Monitor
@@ -45,17 +47,19 @@ With the **IPEM** board in hand, you are not doubt eager to get it running, with
 
 
 -   **Initial Configuration**
--   	Leave as defaults (for ATM90E32)
+	- Leave as defaults (for ATM90E32)
 
 -   **Setup WiFi**
 	- Goto 'WiFi-OTA.h'
-		- Enter SSID/PWD
+		- Enter SSID / Password
 		- Static IP Required?
-			- Enter IP or leave for DHCP
+			- Enter IP, or leave for DHCP
 	- Check WebServer
 		- Open Web Browser using board IP address
 
 ![IPEM PlatformIO - WiFi Settings](https://ditronix.net/wp-content/uploads/2023/05/IPEM-PlatformIO-WiFi-Settings.png)
+
+*Web Browser Example Pages*
 
 ![IPEM Push OTA Web Home Page](https://ditronix.net/wp-content/uploads/2023/05/IPEM-Push-OTA-Web-Home-Page.png)
 
@@ -64,6 +68,7 @@ With the **IPEM** board in hand, you are not doubt eager to get it running, with
 -   **Connect Mains transformer.**
 	- Connect 12V AC, to board AC In.
 	- If only single voltage, connect V1, 2 and 3.
+		+ Board will work OK without these connections but CT2 and CT3 Power Readings may not show.
 	- Reset board and check Voltage
 
 ![IPEM - Greenbrook DAT01A AC Bell Transformer](https://ditronix.net/wp-content/uploads/2023/05/IPEM-Greenbrook-DAT01A-AC-Bell-Transformer-scaled.jpg)
