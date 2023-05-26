@@ -24,11 +24,13 @@ The **IPEM** [IPEM_1_Test_Code_ATM90E32_ATM90E36](https://github.com/DitroniX/IP
 
 **Value Formatting**
 
-PublishMQTTMessage(String SensorName, float SensorValue, int dPlaces = 1, int dWidth = 5, int dQOS = 0)
+**PublishMQTTMessage**(String **SensorName**, float **SensorValue**, int **dPlaces** = 1, int **dWidth** = 5, int **dQOS** = 0)
 
-The sensor name forms part of the MQTT Topic. For example:  ipem/'SensorName'
+* Default options are provided for _dPlaces_ (typically 0,1,2 etc.), _dWidth _(typically 5), and **dQOS **(typically 0 or 1)
 
-The MQTT Payload includes formatting options within the message.  This typicaly is the number of decimal places to display and publish.
+* The sensor name forms part of the MQTT Topic. For example:  ipem/'SensorName'
+
+The MQTT Payload includes formatting options within the message, as highlighted above.  This typically is the number of decimal places to display and publish.
 
 
     `// Test Message Example.`
