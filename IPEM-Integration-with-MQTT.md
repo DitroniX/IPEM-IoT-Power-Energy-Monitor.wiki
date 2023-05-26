@@ -1,5 +1,7 @@
 The **IPEM** [IPEM_1_Test_Code_ATM90E32_ATM90E36](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/tree/main/Code/IPEM_1_Test_Code_ATM90E32_ATM90E36) (230526 onwards), includes direct publishing of MQTT messages.
 
+**Example Messages**
+
 ![IPEM PlatformIO - MQTT Example](https://ditronix.net/wp-content/uploads/2023/05/IPEM-PlatformIO-MQTT-Example.png)
 
 ![IPEM PlatformIO - MQTT Example in MQTT Explorer](https://ditronix.net/wp-content/uploads/2023/05/IPEM-PlatformIO-MQTT-Example-in-MQTT-Explorer.png)
@@ -42,16 +44,22 @@ The MQTT Payload includes formatting options within the message.  This typicaly 
     `PublishMQTTMessage("LineFrequency", LineFrequency, 2);`
 
 
-Enabling MQTT
+**Enabling MQTT**
 
 Within MQTT.h, the below user options are provided:
 
-// MQTT Server info.  Setup with your MQTT Configration
-const char *MQTTServer = "192.168.28.12"; // MQTT Server IP Address (Typically a Fixed Local Address)
-int MQTTPort = 1883;                      // MQTT Network Port (Default 1883)
-boolean EnableMQTT = true;                // Change to true to enable read Loop and sending data to MQTT.  Default false.
-const char *MQTTUser = "";                // MQTT User - if applicable
-const char *MQTTPassword = "";            // MQTT Password - if applicable
-String MQTTTopicMain = "ipem";            // MQTT Default Topic. Exclude the trailng /
+`// MQTT Server info.  Setup with your MQTT Configration`
+
+`const char *MQTTServer = "192.168.28.12"; // MQTT Server IP Address (Typically a Fixed Local Address)`
+
+`int MQTTPort = 1883;                      // MQTT Network Port (Default 1883)`
+
+`boolean EnableMQTT = true;                // Change to true to enable read Loop and sending data to MQTT.  Default false.`
+
+`const char *MQTTUser = "";                // MQTT User - if applicable`
+
+`const char *MQTTPassword = "";            // MQTT Password - if applicable`
+
+`String MQTTTopicMain = "ipem";            // MQTT Default Topic. Exclude the trailing /`
 
 
