@@ -50,7 +50,7 @@ Within MQTT.h, the below user options are provided:
 
 `// MQTT Server info.  Setup with your MQTT Configration`
 
-`const char *MQTTServer = "192.168.28.12"; // MQTT Server IP Address (Typically a Fixed Local Address)`
+`const char *MQTTServer = "192.168.1.12"; // MQTT Server IP Address (Typically a Fixed Local Address)`
 
 `int MQTTPort = 1883;                      // MQTT Network Port (Default 1883)`
 
