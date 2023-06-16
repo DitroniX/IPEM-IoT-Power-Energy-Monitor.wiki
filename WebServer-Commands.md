@@ -16,6 +16,8 @@ The **IPEM WebServer** [Code](https://github.com/DitroniX/IPEM-IoT-Power-Energy-
 
 Using this URL structure, you are able to directly control the IPEM board, from the same IP as the OTA, or control from Home Automation, such as Domoticz.
 
+For safety (as we do not now what is connected to teh PWM or DAC Output, the output is initially turned off after any command.
+
 **Settings**
 
 All values from both [PWM](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/wiki/PWM-Output-(Tracking-Power)) and [DAC](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/wiki/DAC-Output-(Tracking-Power)), are configurable within the code.  The Output is only sent upon change of variable value.  Turning off, will turn the respective output off.
