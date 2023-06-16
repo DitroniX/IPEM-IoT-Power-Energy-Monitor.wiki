@@ -8,6 +8,6 @@ In order to correctly read Active Power, Apparent Power etc. with a single AC su
 
 **2)** Short the ATM V1P Jumper (All three pads).
 
-**The result of this simple modification, is that AC input to the terminal block, will feed into all three AC channels.**
+**The result of this simple modification, is that single AC input voltage from the 12V transformer, to the terminal block, will feed into all three AC voltage channels.**
 
 NB.  You should normally leave the ATM_SINGLEVOLTAGE true, as you are sampling the single (common to all) AC Mains Voltage, irrespective of the current clamps, which could be on the mains tail, inverter etc.
