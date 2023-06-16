@@ -18,4 +18,4 @@ _Development and testing Use.  EnablePWMTestOutput will over-ride EnablePWMLocal
 
 A PWM connection can be taken from the USER GPIO pads on the bottom of the board, marked 17/TX and 16/TX.  The default GPIO in the PWM code uses GPIO17.  So you can simply connect the 17 and GND (Ground).
 
-
+WIP.  These notes are work-in-progress and will be expanded.
