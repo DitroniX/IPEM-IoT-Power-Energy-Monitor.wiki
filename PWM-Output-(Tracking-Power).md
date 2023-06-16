@@ -4,13 +4,13 @@ An example of the output can be seen in this [Output File](https://github.com/Di
 
 Three User Variables are provided, which enable and disable this function.
 
-// Variables USER and External (Power Up Default)
+_Variables USER and External (Power Up Default)_
 
-EnablePWMLocal = true;  // Enable/TurnOn PWM Local. Default(false) Soft Switch for Local Direct Control /PWM-On /PWM-Off
+**EnablePWMLocal **= true;  // Enable/TurnOn PWM Local. Default(false) Soft Switch for Local Direct Control /PWM-On /PWM-Off
 
-EnablePWMRemote = false; // Enable/Allow PWM Remote Power Control. Default(false) Soft Switch for Remote Control /PWM-Remote
+**EnablePWMRemote **= false; // Enable/Allow PWM Remote Power Control. Default(false) Soft Switch for Remote Control /PWM-Remote
 
-// Development and testing Use.  EnablePWMTestOutput will over-ride EnablePWMLocal and EnablePWMRemote
+_Development and testing Use.  EnablePWMTestOutput will over-ride EnablePWMLocal and EnablePWMRemote_
 
-EnablePWMTestOutput = false; // Enable/TurnOn Continuous PWM Cycle Test.  Will Bypass Actual Readings. Default(false)
+**EnablePWMTestOutput **= false; // Enable/TurnOn Continuous PWM Cycle Test.  Will Bypass Actual Readings. Default(false)
 
