@@ -16,7 +16,22 @@ The **IPEM WebServer** [Code](https://github.com/DitroniX/IPEM-IoT-Power-Energy-
 
 Using this URL structure, you are able to directly control the IPEM board, from the same IP as the OTA, or control from Home Automation, such as Domoticz.
 
-The DAC Test includes three modes.  Modes 0 = Dynamic Output based on CT Power. 1 = Sinewave (Default 10Hz).  2 = Fixed Test Voltage.  This being used for calibration etc.
+**Settings**
+
+All values from both PWM and DAC, are configurable within the code.  The Output is only sent upon change of variable value.  Turning off, will turn the respective output off.
+
+A default maximum power of 4000 Watts is in the formula for range control.  So, 0-4000W = 0-100%.
+
+The settings applied upon initialisation are:
+* PWM Resolution Bit:             14
+* PWM Maximum Resolution:         16383
+* DAC Resolution Bit:             8
+* DAC Maximum Resolution:         255
+
+The DAC Test Mode includes three modes/options within the code.    These will be expanded to URL control too.
+* 0 = Dynamic Output based on CT Power. 
+* 1 = Sinewave (Default 10Hz).  
+* 2 = Fixed Test Voltage.  This being used for calibration etc.
 
 The DAC control includes the ability to Set Fixed DAC Output from Remote Value, or Leave to Dynamic CT Power Values (WIP)
 
