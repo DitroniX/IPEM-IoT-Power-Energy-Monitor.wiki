@@ -18,7 +18,7 @@ Using this URL structure, you are able to directly control the IPEM board, from 
 
 **Settings**
 
-All values from both PWM and DAC, are configurable within the code.  The Output is only sent upon change of variable value.  Turning off, will turn the respective output off.
+All values from both [PWM](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/wiki/PWM-Output-(Tracking-Power)) and [DAC](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/wiki/DAC-Output-(Tracking-Power)), are configurable within the code.  The Output is only sent upon change of variable value.  Turning off, will turn the respective output off.
 
 A default maximum power of 4000 Watts is in the formula for range control.  So, 0-4000W = 0-100%.
 
