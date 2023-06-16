@@ -5,6 +5,7 @@ The board has 3 x AC Voltage Inputs (ATM_V1P, ATM_V2P and ATM_V3P). _By default,
 In order to correctly read Active Power, Apparent Power etc. with a single AC supply, you will need to:
 
 **1)** Short ATM_V1P, ATM_V2P and ATM_V3P - which are the 1, 2 and 3 on the board.
+
 **2)** Short the ATM V1P Jumper (All three pads).
 
 **The result of this simple modification, is that AC input to the terminal block, will feed into all three AC channels. **
