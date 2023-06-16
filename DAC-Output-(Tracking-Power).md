@@ -19,4 +19,4 @@ Development and testing Use. EnableDACTestOutput will over-ride EnableDACLocal a
 
 As the IPEM board does not have a direct output from a DAC port, a simple but delicate PCB modification would be required.
 
-Details to follow.
+WIP.  These notes are work-in-progress and will be expanded.
