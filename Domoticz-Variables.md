@@ -1,4 +1,4 @@
-The below, is a list of variables which can be published to Domoticz. 
+The below, is a list of IPEM variables which can be published to Domoticz. 
 
 Simply change an index number > 0, and it will automatically publish to that index.  You could add a different index to all variables, if you really wished.
 
