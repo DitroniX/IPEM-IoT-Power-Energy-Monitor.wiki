@@ -1,5 +1,7 @@
 The IPEM, IoT Power Energy Monitor board, has been designed to be flexible and whilst providing Energy Monitoring functionality, it also has other options for experimenting.
 
+**This information does NOT apply is using the board for full three phase power monitoring**
+
 The board has 3 x AC Voltage Inputs (ATM_V1P, ATM_V2P and ATM_V3P). _By default, the AC Input Terminal Socket is configure to go to ATM_V1P only and the board is software configured to Single Voltage - which is fine for testing._
 
 In order to correctly read Active Power, Apparent Power etc. with a single AC supply, you will need to:
