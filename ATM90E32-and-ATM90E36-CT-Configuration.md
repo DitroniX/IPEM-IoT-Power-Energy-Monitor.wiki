@@ -48,7 +48,7 @@ Whilst the PCB itself remains consistent between the two variants, we need to ma
 * R19 and R20 = 0R
 * C9 = 10u
 
-![ATM90E32](https://ditronix.net/wp-content/uploads/2023/02/IPEM-ESP32-ATM90E32-Configured-CT4-Input-SDK-1.2302-201P.png)
+![ATM90E32](https://ditronix.net/wp-content/uploads/2023/07/IPEM-ESP32-ATM90E32-Configured-CT4-Input-SDK-1.2302-201P.png)
 
 
 
@@ -58,6 +58,6 @@ Whilst the PCB itself remains consistent between the two variants, we need to ma
 * R19 and R20 = 2R4
 * C9 = 18n
 
-![ATM90E36](https://ditronix.net/wp-content/uploads/2023/02/IPEM-ESP32-ATM90E36-Configured-CT4-Input-SDK-1.2302-201P.png)
+![ATM90E36](https://ditronix.net/wp-content/uploads/2023/07/IPEM-ESP32-ATM90E36-Configured-CT4-Input-SDK-1.2302-201P.png)
 
 
