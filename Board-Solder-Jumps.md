@@ -4,11 +4,11 @@ Board configuration options are a mix of hardware and software.  The board hardw
 
 **IPEM IoT Power Energy Monitor ATM90E32 Solder Jumpers**
 
-![IPEM IoT Power Energy Monitor ATM90E32 Solder Jumpers](https://ditronix.net/wp-content/uploads/2023/02/IPEM-ESP32-ATM90E32-IoT-Power-Energy-Monitor-Board-Solder-Links-scaled.jpg)
+![IPEM IoT Power Energy Monitor ATM90E32 Solder Jumpers](https://ditronix.net/wp-content/uploads/2023/07/IPEM-ESP32-ATM90E32-IoT-Power-Energy-Monitor-Board-Solder-Links-scaled.jpg)
 
 **IPEM IoT Power Energy Monitor ATM90E36 Solder Jumpers**
 
-![IPEM IoT Power Energy Monitor ATM90E36 Solder Jumpers](https://ditronix.net/wp-content/uploads/2023/02/IPEM-ESP32-ATM90E36-IoT-Power-Energy-Monitor-Board-Solder-Links-scaled.jpg)
+![IPEM IoT Power Energy Monitor ATM90E36 Solder Jumpers](https://ditronix.net/wp-content/uploads/2023/07/IPEM-ESP32-ATM90E36-IoT-Power-Energy-Monitor-Board-Solder-Links-scaled.jpg)
 
 **Configurable Solder Jumpers**
 
