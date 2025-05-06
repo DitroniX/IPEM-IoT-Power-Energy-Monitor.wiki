@@ -89,7 +89,7 @@ Should you notice errors in your reading readings, it is worth double checking t
 
 ### **Import Export Wrong Way**
 
-This is cause through through the CT Clamp and AC input being 180 degrees out.
+This is caused through the CT Clamp and AC input being 180 degrees out.
 
 Simple reverse either the AC input(s) polarity, or turn the CT Clamp direction 180 degrees.
 
@@ -97,8 +97,8 @@ Simple reverse either the AC input(s) polarity, or turn the CT Clamp direction 1
 
 This can be caused by:
 
-* AC Low Voltage Input too low (or too high.
-
+* AC Low Voltage Input too low (or too high).
+* Ensure the formula, or Voltage Gain used for the ATM90E36 voltage reference (uGain = UgainA | 20200 Default Starting Value), is correct.
 
 
 
