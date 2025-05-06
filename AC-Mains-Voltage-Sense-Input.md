@@ -28,6 +28,9 @@ The AC input voltage needs to be roughly 8V to 12V, with a maximum of around 20V
 * If the input is too low, the AC waveform can get noisy and not get detected correctly leading to erratic voltage readings.
 * If the input is too high, the AC waveform can get noisy or distorted and not get detected correctly leading to erratic voltage readings.
 
+### **Transformers**
+
+The below diagram annotates the various transformer configurations available, depending on what you wish to monitor.
 
 ![Transformer Connections](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20AC%20Input%20Connections.png)
 
