@@ -54,7 +54,7 @@ The other side of the low voltage transformer will go to the COM (common), conne
 
 This is a typical house or office in the USA, where two 110-115V AC supplies are brought into the premises.
 
-For split phase to be correctly measured, you will need to use the [DIP Switches](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor/wiki/DIP-Switch-Configuration) to configure to SPLIT PHASE.  
+For split phase to be correctly measured, you will need to use the [DIP Switches](https://ditronix.github.io/projects/ipem-pihat/DIP-Switch-Configuration.html) to configure to SPLIT PHASE.  
 
 ### **Connections**
 
