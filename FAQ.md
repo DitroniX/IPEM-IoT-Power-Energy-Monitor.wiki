@@ -78,3 +78,5 @@ Some sample code is available on ESPHome website for the ATM90E32.  This should 
 [https://esphome.io/components/sensor/atm90e32.html](https://esphome.io/components/sensor/atm90e32.html)
 
 ***
+
+[DitroniX Home Assistant and ESPHome documentation](https://ditronix.github.io/projects/home-assistant/)
