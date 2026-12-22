@@ -9,6 +9,7 @@ The colour PDF helps distinguish signals and connections when viewing the schema
 | --- | --- | --- |
 | ESP32UE ATM90E36 Variant SDK 1.2306.204P | [Colour](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20ESP32UE%20ATM90E36%20Variant%20SDK%201.2306.204P%20Schematic.pdf) | Not Available |
 | ESP32UE ATM90E32 Variant SDK 1.2304.203P | [Colour](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20ESP32UE%20ATM90E32%20Variant%20SDK%201.2304.203P%20Schematic.pdf) | Not Available |
+| ESP32 ATM90E32 ATM90E36 Variant SDK 1.2303.201PU | [Colour](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20ESP32%20ATM90E32%20ATM90E36%20Variant%20SDK%201.2303.201PU%20Schematic.pdf) | Not Available |
 | ESP32 ATM90E32 ATM90E36 SDK 1.2302.201P | [Colour](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/blob/main/Datasheets%20and%20Information/IPEM%20ESP32%20ATM90E32%20ATM90E36%20SDK%201.2302.201P%20Schematic.pdf) | Not Available |
 | 1.2303.202P | Not Available | Not Available |
 <!-- schematic-pdf-table:end -->
