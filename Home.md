@@ -2,7 +2,21 @@
 
 Welcome to the **IPEM-IoT-Power-Energy-Monitor** wiki!
 
-These GitHub Wiki pages are work-in-progress, as this new board has just been released.
+These pages support the original IPEM E32 and E36 boards, which have been superseded by the current range.
+
+## Compare current energy monitors
+
+**[Compare DitroniX mains power and energy monitors](https://ditronix.net/pages/compare-mains-power-energy-monitors)** to choose an alternative for your sensing and connectivity requirements.
+
+The following current models include an embedded MCU for onboard firmware:
+
+- [IPEM S3-AI](https://docs.ditronix.net/projects/ipem-s3-ai/) — ESP32-S3.
+- [IPEM SIX](https://docs.ditronix.net/projects/ipem-six/) — ESP32-C5.
+- [IPEM Plus](https://docs.ditronix.net/projects/ipem-plus/) — ESP32-C5.
+- [IPEM NB-IoT](https://docs.ditronix.net/projects/ipem-nb-iot/) — ESP32-C5.
+- [EPEM E32 and E36](https://docs.ditronix.net/projects/epem/) — ESP32-C6.
+
+[IPEM PiHat and PiHat Lite](https://docs.ditronix.net/projects/ipem-pihat/) are also available for Raspberry Pi or another external controller; they do not include an embedded MCU.
 
 **For Installation, Flashing and Configuration information click [here](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/wiki/Firmware-Configuration-and-Flashing)**
 
