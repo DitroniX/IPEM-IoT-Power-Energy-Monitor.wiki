@@ -1,10 +1,26 @@
-Welcome to the **IPEM-IoT-Power-Energy-Monitor** wiki!
+# IPEM Power and Energy Monitor
+
+<!-- ditronix-project-overview -->
+The original IPEM E32 and E36 boards combine ESP32 processing with dedicated mains power and energy metering.
+<!-- /ditronix-project-overview -->
 
 <!-- ditronix-guide-links -->
 ## Find a guide
 
 [Code docs](https://docs.ditronix.net/code/IPEM-IoT-Power-Energy-Monitor/) · [GitHub Wiki](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/wiki/Updates) · [Discussions](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/discussions)
 <!-- /ditronix-guide-links -->
+
+<!-- ditronix-project-at-a-glance -->
+## Board at a glance
+
+| What it offers | Details |
+| --- | --- |
+| Generation | Original IPEM platform; newer alternatives are listed below. |
+| Meter variants | ATM90E32 or ATM90E36; match the firmware to the fitted IC. |
+| Inputs | AC voltage references and current-clamp sensing. |
+| Interfaces | I²C display and peripheral connections. |
+| Resources | Retained board documentation and firmware examples. |
+<!-- /ditronix-project-at-a-glance -->
 
 These pages support the original IPEM E32 and E36 boards, which have been superseded by the current range.
 
