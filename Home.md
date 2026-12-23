@@ -2,6 +2,12 @@
 
 Welcome to the **IPEM-IoT-Power-Energy-Monitor** wiki!
 
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Code docs](https://docs.ditronix.net/code/IPEM-IoT-Power-Energy-Monitor/) · [GitHub Wiki](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/wiki) · [Discussions](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/discussions)
+<!-- /ditronix-guide-links -->
+
 These pages support the original IPEM E32 and E36 boards, which have been superseded by the current range.
 
 ## Compare current energy monitors
