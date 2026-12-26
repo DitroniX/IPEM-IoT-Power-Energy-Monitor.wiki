@@ -1,5 +1,8 @@
 # IPEM Power and Energy Monitor
 
+[DMA and waveform data](https://docs.ditronix.net/projects/ipem/DMA-Overview) — E32/E36 differences, board control options, S3 examples, code, tools and measured results.
+
+
 <!-- ditronix-project-overview -->
 The original IPEM E32 and E36 boards combine ESP32 processing with dedicated mains power and energy metering.
 <!-- /ditronix-project-overview -->
@@ -51,3 +54,5 @@ The following current models include an embedded MCU for onboard firmware:
 ![Display-Type-B](https://ditronix.net/wp-content/uploads/2023/02/IPEM-ESP32-ATM90E32-ATM90E36-IoT-Power-Energy-Monitor-Board-Connections-1-scaled.jpg?raw=true)
 
 Dave Williams March 2024
+
+DitroniX.net

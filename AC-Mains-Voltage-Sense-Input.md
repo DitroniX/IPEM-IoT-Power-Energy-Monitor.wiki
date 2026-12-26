@@ -6,6 +6,18 @@ A low voltage AC signal (8 to 12V AC RMS), is typically provided, for safety rea
 
 Most users use a Bell Transformer, such as a GreenBrook DAT01A. or TLC TC TR7.   You could use a 'wall wart' type power supply but this MUST be an AC _transformer _type and NOT a switched mode.
 
+<!-- transformer-analysis-links -->
+## Transformer analysis and measured comparisons
+
+See [AC Mains Transformer Analysis](https://docs.ditronix.net/projects/ipem-s3-ai/AC-Mains-Transformer-Analysis) for the recorded setup, transformer comparisons, off-load voltages, waveform/THD examples and the meaning of the gain settings.
+
+- The measurements were made on **IPEM S3-AI**, not this board. Check this board's metering IC, divider, input limits and control wiring before applying the method or selecting a transformer.
+- SPI RMS calibration and raw-waveform DMA capability are different features. Do not assume an ATM90E32AS board supports the ATM90E36A streaming mode or runs the S3 firmware unchanged.
+- [Related IPEM/EPEM voltage and transformer pages](https://docs.ditronix.net/projects/ipem-s3-ai/AC-Mains-Transformer-Analysis#other-ipem-and-epem-monitors) link the corresponding board-specific guides.
+
+<!-- /transformer-analysis-links -->
+
+
 ## Inputs
 
 These low voltage AC signal connections go to the ATM90E36 ATM_V1P, ATM_V2P and ATM_V3P inputs.
@@ -102,9 +114,4 @@ This can be caused by:
 * AC Low Voltage Input too low (or too high).
 * Ensure the formula, or Voltage Gain used for the ATM90E36 voltage reference (uGain = UgainA | 20200 Default Starting Value), is correct.
 
-
-
-
-
-
-
+DitroniX.net

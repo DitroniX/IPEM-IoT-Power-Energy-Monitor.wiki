@@ -15,3 +15,16 @@ In order to correctly read Active Power, Apparent Power etc. with a single AC su
 **The result of this simple modification, is that single AC input voltage from the 12V transformer, to the terminal block, will feed into all three AC voltage channels.**
 
 NB.  You should normally leave the ATM_SINGLEVOLTAGE true, as you are sampling the single (common to all) AC Mains Voltage, irrespective of the current clamps, which could be on the mains tail, inverter etc.
+
+<!-- transformer-analysis-links -->
+## Transformer analysis and measured comparisons
+
+See [AC Mains Transformer Analysis](https://docs.ditronix.net/projects/ipem-s3-ai/AC-Mains-Transformer-Analysis) for the recorded setup, transformer comparisons, off-load voltages, waveform/THD examples and the meaning of the gain settings.
+
+- The measurements were made on **IPEM S3-AI**, not this board. Check this board's metering IC, divider, input limits and control wiring before applying the method or selecting a transformer.
+- SPI RMS calibration and raw-waveform DMA capability are different features. Do not assume an ATM90E32AS board supports the ATM90E36A streaming mode or runs the S3 firmware unchanged.
+- [Related IPEM/EPEM voltage and transformer pages](https://docs.ditronix.net/projects/ipem-s3-ai/AC-Mains-Transformer-Analysis#other-ipem-and-epem-monitors) link the corresponding board-specific guides.
+
+<!-- /transformer-analysis-links -->
+
+DitroniX.net
